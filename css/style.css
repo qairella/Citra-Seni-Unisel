@@ -1,0 +1,82 @@
+/* Subtle radial gold dot pattern for dark banners */
+.gold-dot-pattern {
+background-color: #121212;
+background-image: radial-gradient(rgba(234, 179, 8, 0.14) 1px, transparent 1px);
+background-size: 26px 26px;
+}
+
+/* Focus visible accessibility ring */
+:focus-visible {
+outline: 2px solid #EAB308;
+outline-offset: 2px;
+border-radius: 6px;
+}
+
+/* Page fade-in animation */
+main {
+animation: fadeIn 0.35s ease-out forwards;
+}
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scrolling announcement ticker */
+@keyframes marquee {
+0% { transform: translateX(0%); }
+100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+display: inline-flex;
+white-space: nowrap;
+animation: marquee 32s linear infinite;
+}
+.animate-marquee:hover {
+animation-play-state: paused;
+}
+
+/* FAQ Accordion smooth transition */
+.faq-answer {
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.35s ease;
+}
+.faq-item.open .faq-answer {
+max-height: 260px;
+}
+.faq-item.open .faq-icon {
+transform: rotate(180deg);
+}
+.faq-icon {
+transition: transform 0.3s ease;
+}
+
+/* Active Navigation Highlight */
+.nav-btn[aria-current="page"] {
+color: #EAB308;
+background-color: rgba(255, 255, 255, 0.1);
+}
+.mobile-nav-btn[aria-current="page"] {
+color: #EAB308;
+background-color: rgba(217, 161, 11, 0.16);
+}
+
+/* Refined soft card shadows */
+.soft-card {
+box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.07);
+border: 1px solid rgba(18, 18, 18, 0.08);
+transition: all 0.3s ease;
+}
+.dark .soft-card {
+box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.55);
+border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.soft-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 18px 36px -12px rgba(0, 0, 0, 0.13);
+border-color: rgba(217, 161, 11, 0.4);
+}
+.dark .soft-card:hover {
+box-shadow: 0 18px 36px -12px rgba(0, 0, 0, 0.75);
+border-color: rgba(234, 179, 8, 0.45);
+}

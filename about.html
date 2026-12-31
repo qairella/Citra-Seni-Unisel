@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Kelab Citra Seni UNISEL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], serif: ['Playfair Display', 'Georgia', 'serif'] },
+                    colors: { ivory: '#FAF9F6', ivoryAlt: '#F3F2EE', charcoal: '#121212', charcoalSoft: '#1C1C1C', darkBg: '#0E0E0E', darkSurface: '#1A1A1A', darkAlt: '#141414', gold: '#D9A10B', goldLight: '#EAB308' }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body class="bg-ivory text-gray-800 dark:bg-darkBg dark:text-gray-100 font-sans antialiased flex flex-col min-h-screen overflow-x-hidden transition-colors duration-300">
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-charcoal/95 backdrop-blur-md text-white border-b border-gold/35 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 text-left group" aria-label="Kelab Citra Seni UNISEL Home">
+                    <div class="w-11 h-11 rounded-full shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <circle cx="50" cy="50" r="46" fill="#121212" stroke="#EAB308" stroke-width="3.5"/>
+                            <circle cx="50" cy="50" r="39" fill="none" stroke="#D9A10B" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+                            <path d="M54 18C38 18 26 31 26 48C26 65 39 78 55 78C61 78 67 76 72 72C67 74 62 75 56 74C43 72 34 61 35 47C36 34 45 24 57 20C56 19 55 18 54 18Z" fill="#EAB308"/>
+                            <path d="M58 29L63 39L73 41L65 48L67 58L58 53L49 58L51 48L43 41L53 39L58 29Z" fill="#FAF9F6" opacity="0.92"/>
+                            <circle cx="58" cy="44" r="2.8" fill="#121212"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-serif font-bold text-lg text-goldLight tracking-wide">Citra Seni</span>
+                        <span class="text-[10px] uppercase tracking-[0.14em] text-gray-300 font-medium hidden sm:block">UNISEL &bull; Creative. Critical. Innovative</span>
+                    </div>
+                </a>
+
+                <nav class="hidden xl:flex items-center space-x-0.5" aria-label="Primary Navigation">
+                    <a href="index.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Home</a>
+                    <a href="about.html" aria-current="page" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">About</a>
+                    <a href="events.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Events</a>
+                    <a href="membership.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Membership</a>
+                    <a href="contact.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Contact</a>
+                    <span class="h-4 w-px bg-white/15 mx-1" aria-hidden="true"></span>
+                    <a href="gallery.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Gallery</a>
+                    <a href="faq.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">FAQ</a>
+                    <a href="orgchart.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Org Chart</a>
+                    <a href="achievements.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Achievements</a>
+                    <a href="merch.html" class="nav-btn px-2.5 py-2 rounded-lg text-xs font-medium text-gray-200 hover:text-goldLight transition">Merch</a>
+                </nav>
+
+                <div class="flex items-center gap-2">
+                    <button onclick="openCartModal()" class="relative w-10 h-10 rounded-xl bg-white/10 hover:bg-gold hover:text-charcoal text-goldLight border border-white/15 flex items-center justify-center transition" aria-label="Open merchandise bag">
+                        <span aria-hidden="true" class="text-base">&#128717;</span>
+                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full bg-goldLight text-charcoal text-[11px] font-bold flex items-center justify-center">0</span>
+                    </button>
+                    <button onclick="toggleDarkMode()" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-gold hover:text-charcoal text-goldLight border border-white/15 flex items-center justify-center transition" aria-label="Toggle dark and light mode">
+                        <span id="themeIcon" class="text-base">&#9790;</span>
+                    </button>
+                    <button id="mobileToggle" onclick="toggleMobileMenu()" class="xl:hidden w-10 h-10 rounded-xl bg-white/10 hover:bg-gold hover:text-charcoal text-goldLight border border-white/15 flex items-center justify-center transition" aria-label="Open navigation menu" aria-expanded="false">
+                        <span id="hamburgerIcon" class="text-lg leading-none">&#9776;</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden xl:hidden bg-charcoal border-t border-white/10 px-4 pt-3 pb-5 max-h-[80vh] overflow-y-auto">
+            <a href="index.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">1. Home / Main</a>
+            <a href="about.html" aria-current="page" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">2. Profile / About Us</a>
+            <a href="events.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">3. Events &amp; Activities</a>
+            <a href="membership.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">4. Membership</a>
+            <a href="contact.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">5. Contact Us</a>
+            <a href="gallery.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">6. Gallery</a>
+            <a href="faq.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">7. FAQ</a>
+            <a href="orgchart.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">8. Organisation Chart</a>
+            <a href="achievements.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">9. Achievements &amp; Collabs</a>
+            <a href="merch.html" class="mobile-nav-btn block px-4 py-2.5 rounded-xl text-sm font-medium text-gray-200 hover:text-goldLight transition">10. Merchandise</a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT: ABOUT US -->
+    <main class="flex-grow">
+        <div class="gold-dot-pattern text-white py-14 text-center border-b border-gold/30">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold mb-2">Profile &amp; <span class="text-goldLight">About Us</span></h1>
+                <p class="text-gray-300 max-w-2xl mx-auto text-sm sm:text-base">Discover our background, vision, mission, objectives, advisor, and 2026/2027 committee directory.</p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                <article class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-8">
+                    <span class="text-gold text-xs font-bold uppercase tracking-[0.14em]">History &amp; Identity</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-1 mb-4 dark:text-white">Club Background</h2>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+                        <strong>Kelab Citra Seni UNISEL</strong> is the official cultural and performing arts club registered under the Student Affairs Division (HEP) at Universiti Selangor. Guided by our motto <em>Creative. Critical. Innovative.</em>, we unite passionate students across Bestari Jaya and Shah Alam.
+                    </p>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Our members actively represent UNISEL in official ceremonies, convocation galas, inter-university cultural festivals, and creative heritage workshops.
+                    </p>
+                </article>
+
+                <div class="space-y-5">
+                    <article class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-6 border-l-4 border-l-gold">
+                        <h3 class="font-serif text-xl font-bold mb-2 dark:text-white">Vision</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                            To be a premier collegiate cultural and performing arts collective in Malaysia that elevates traditional heritage into contemporary, inspiring artistic expression.
+                        </p>
+                    </article>
+                    <article class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-6 border-l-4 border-l-gold">
+                        <h3 class="font-serif text-xl font-bold mb-2 dark:text-white">Mission &amp; Objectives</h3>
+                        <ul class="text-sm text-gray-600 dark:text-gray-300 space-y-1.5 list-disc list-inside">
+                            <li>Preserve and promote Malaysia's multicultural performing arts among youth.</li>
+                            <li>Provide inclusive training in dance, theater, music, and stage production.</li>
+                            <li>Foster leadership, confidence, and teamwork across UNISEL faculties.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Club Advisor Card -->
+            <div class="bg-charcoal text-white rounded-3xl p-7 sm:p-8 border border-gold/30 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
+                    <div class="w-20 h-20 rounded-full bg-gold/15 border border-goldLight flex items-center justify-center shrink-0 text-goldLight font-serif text-2xl font-bold">
+                        PA
+                    </div>
+                    <div>
+                        <span class="text-goldLight text-xs font-bold uppercase tracking-[0.16em]">Club Advisor</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1">Puan Nurul Huda binti Ahmad</h3>
+                        <p class="text-gray-300 text-sm mt-1">Cultural &amp; Arts Unit, Student Affairs Division (HEP), Universiti Selangor</p>
+                        <p class="text-gray-400 text-xs mt-1">advisor.citra@demo.unisel.edu.my</p>
+                    </div>
+                </div>
+                <a href="orgchart.html" class="px-6 py-2.5 rounded-full bg-goldLight hover:bg-yellow-400 text-charcoal font-semibold text-sm shrink-0 transition">
+                    View Full Org Chart &rarr;
+                </a>
+            </div>
+
+            <!-- Committee Directory Table -->
+            <div>
+                <div class="mb-5">
+                    <span class="text-gold text-xs font-bold uppercase tracking-[0.14em]">Session 2026/2027</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-1 dark:text-white">Committee Directory</h2>
+                </div>
+                <div class="overflow-x-auto bg-white dark:bg-darkSurface rounded-2xl soft-card">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead class="bg-charcoal text-goldLight uppercase text-xs tracking-wider">
+                            <tr>
+                                <th class="px-6 py-4 font-semibold">Position</th>
+                                <th class="px-6 py-4 font-semibold">Name</th>
+                                <th class="px-6 py-4 font-semibold">Faculty</th>
+                                <th class="px-6 py-4 font-semibold">Role</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 dark:divide-white/10">
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">President</td><td class="px-6 py-4">Ahmad Danial bin Rosli</td><td class="px-6 py-4">FCVAC</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Leads club direction &amp; official representation.</td></tr>
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">Vice President</td><td class="px-6 py-4">Nur Aina Safiyya binti Kamal</td><td class="px-6 py-4">FESS</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Coordinates Bestari Jaya &amp; Shah Alam activities.</td></tr>
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">Secretary General</td><td class="px-6 py-4">Siti Khadijah binti Ismail</td><td class="px-6 py-4">FCVAC</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Manages documentation, letters &amp; minutes.</td></tr>
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">Treasurer</td><td class="px-6 py-4">Muhammad Harith bin Zainal</td><td class="px-6 py-4">FBA</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Oversees budgets, sponsorships &amp; merch.</td></tr>
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">Creative Tech Lead</td><td class="px-6 py-4">Luqman Hakim bin Roslan</td><td class="px-6 py-4">FCVAC</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Directs stage lighting, sound &amp; projections.</td></tr>
+                            <tr class="hover:bg-gold/10 transition"><td class="px-6 py-4 font-semibold text-gold">Performing Arts Lead</td><td class="px-6 py-4">Kavitha a/p Subramaniam</td><td class="px-6 py-4">FESS</td><td class="px-6 py-4 text-gray-600 dark:text-gray-400">Choreography, dance &amp; theater rehearsals.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SHARED MODAL -->
+    <div id="modalBackdrop" onclick="if (event.target === this) closeModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+        <div class="bg-white dark:bg-darkSurface text-gray-800 dark:text-gray-100 rounded-3xl max-w-lg w-full overflow-hidden border border-gold/40 shadow-2xl">
+            <div class="bg-charcoal text-white px-6 py-4 flex items-center justify-between border-b border-gold/30">
+                <h3 id="modalTitle" class="font-serif text-xl font-bold text-goldLight pr-4">Details</h3>
+                <button onclick="closeModal()" aria-label="Close modal" class="w-8 h-8 rounded-full bg-white/10 hover:bg-gold hover:text-charcoal text-white flex items-center justify-center">&times;</button>
+            </div>
+            <div id="modalBody" class="p-6 text-sm leading-relaxed"></div>
+        </div>
+    </div>
+
+    <!-- CLEAN 3-COLUMN FOOTER -->
+    <footer class="bg-charcoal text-gray-300 border-t border-white/10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-full shrink-0">
+                            <img src="images/logo.png" alt="Logo Kelab Citra Seni UNISEL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex flex-col leading-tight">
+                            <span class="font-serif font-bold text-lg text-goldLight">Citra Seni UNISEL</span>
+                            <span class="text-[10px] uppercase tracking-[0.16em] text-gray-300 font-medium mt-0.5">CREATIVE. CRITICAL. INNOVATIVE</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-xs">Official cultural and performing arts club of Universiti Selangor (Bestari Jaya &amp; Shah Alam campuses).</p>
+                </div>
+                <div>
+                    <h4 class="text-goldLight text-xs font-bold uppercase tracking-[0.14em] mb-4">Quick Links</h4>
+                    <div class="grid grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-gray-200">
+                        <a href="index.html" class="hover:text-goldLight transition">Home</a>
+                        <a href="about.html" class="hover:text-goldLight transition">About Us</a>
+                        <a href="events.html" class="hover:text-goldLight transition">Events</a>
+                        <a href="membership.html" class="hover:text-goldLight transition">Membership</a>
+                        <a href="contact.html" class="hover:text-goldLight transition">Contact</a>
+                        <a href="gallery.html" class="hover:text-goldLight transition">Gallery</a>
+                        <a href="faq.html" class="hover:text-goldLight transition">FAQ</a>
+                        <a href="orgchart.html" class="hover:text-goldLight transition">Org Chart</a>
+                        <a href="achievements.html" class="hover:text-goldLight transition">Achievements</a>
+                        <a href="merch.html" class="hover:text-goldLight transition">Merchandise</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-goldLight text-xs font-bold uppercase tracking-[0.14em] mb-4">Connect With Us</h4>
+                    <div class="text-sm text-gray-400 space-y-1.5 leading-relaxed">
+                        <p class="text-gray-200 font-medium">Universiti Selangor (Bestari Jaya Campus)</p>
+                        <p>Jalan Timur Tambahan, 45600 Bestari Jaya,<br>Selangor Darul Ehsan, Malaysia</p>
+                        <p class="pt-1">Email: <a href="mailto:citraseni.demo@unisel.edu.my" class="text-goldLight hover:underline">citraseni.demo@unisel.edu.my</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-6 text-center text-xs text-gray-400">
+                &copy; 2026 Citra Seni UNISEL &bull; IAS1113 Introduction to Web Design. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
