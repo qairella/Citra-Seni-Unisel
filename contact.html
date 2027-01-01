@@ -30,13 +30,7 @@
             <div class="flex items-center justify-between h-20">
                 <a href="index.html" class="flex items-center gap-3 text-left group" aria-label="Kelab Citra Seni UNISEL Home">
                     <div class="w-11 h-11 rounded-full shrink-0 transition-transform duration-300 group-hover:scale-105">
-                        <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <circle cx="50" cy="50" r="46" fill="#121212" stroke="#EAB308" stroke-width="3.5"/>
-                            <circle cx="50" cy="50" r="39" fill="none" stroke="#D9A10B" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
-                            <path d="M54 18C38 18 26 31 26 48C26 65 39 78 55 78C61 78 67 76 72 72C67 74 62 75 56 74C43 72 34 61 35 47C36 34 45 24 57 20C56 19 55 18 54 18Z" fill="#EAB308"/>
-                            <path d="M58 29L63 39L73 41L65 48L67 58L58 53L49 58L51 48L43 41L53 39L58 29Z" fill="#FAF9F6" opacity="0.92"/>
-                            <circle cx="58" cy="44" r="2.8" fill="#121212"/>
-                        </svg>
+                        <img src="images/logo.png" alt="Logo Kelab Citra Seni UNISEL" class="w-full h-full object-cover">
                     </div>
                     <div class="flex flex-col leading-tight">
                         <span class="font-serif font-bold text-lg text-goldLight tracking-wide">Citra Seni</span>
@@ -107,26 +101,27 @@
                             45600 Bestari Jaya, Selangor, Malaysia.
                         </p>
                         <div class="text-sm text-gray-600 dark:text-gray-300 space-y-1">
-                            <p>Email: citraseni.demo@unisel.edu.my</p>
+                            <p>Email : <a href="mailto:citraseniunisel@gmail.com" class="hover:underline">citraseniunisel@gmail.com</a></p>
                             <p>Hours: Mon &ndash; Fri, 9:00 AM &ndash; 5:30 PM MYT</p>
                         </div>
                         <div class="flex flex-wrap gap-2 pt-2">
-                            <a href="https://www.instagram.com/citraseni_unisel/?hl=en" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-charcoal text-goldLight text-xs font-semibold hover:bg-neutral-800 transition">Instagram</a>
-                            <a href="gallery.html" class="px-4 py-2 rounded-full bg-gold/15 text-gold text-xs font-semibold hover:bg-gold/25 transition">YouTube Showcase</a>
-                            <a href="events.html" class="px-4 py-2 rounded-full bg-gold/15 text-gold text-xs font-semibold hover:bg-gold/25 transition">TikTok FCVAC</a>
+                            <a href="https://www.instagram.com/citraseni_unisel/?hl=en" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-gold/15 text-gold text-xs font-semibold hover:bg-gold/25 transition">Instagram</a>
+                            <a href="https://www.youtube.com/@citraseniunisel" target="_blank" class="px-4 py-2 rounded-full bg-gold/15 text-gold text-xs font-semibold hover:bg-gold/25 transition">YouTube</a>
+                            <a href="https://www.tiktok.com/@citraseniunisel" target="_blank" class="px-4 py-2 rounded-full bg-gold/15 text-gold text-xs font-semibold hover:bg-gold/25 transition">TikTok</a>
                         </div>
                     </div>
 
                     <div class="rounded-2xl overflow-hidden border border-gold/30 shadow-lg bg-charcoal">
-                        <svg viewBox="0 0 520 190" width="100%" height="180" role="img" aria-label="Stylized map of UNISEL Bestari Jaya campus">
-                            <rect width="520" height="190" fill="#141414"/>
-                            <path d="M0 110 Q160 75 310 120 T520 90" stroke="#D9A10B" stroke-width="4" fill="none" opacity="0.45"/>
-                            <path d="M130 0 L165 190" stroke="#EAB308" stroke-width="2" stroke-dasharray="6 6" opacity="0.35"/>
-                            <rect x="200" y="52" width="140" height="64" rx="12" fill="rgba(234,179,8,0.14)" stroke="#EAB308"/>
-                            <text x="270" y="80" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="600" font-family="Poppins, sans-serif">Dewan Canselor</text>
-                            <text x="270" y="100" text-anchor="middle" fill="#EAB308" font-size="11" font-family="Poppins, sans-serif">UNISEL Bestari Jaya</text>
-                            <circle cx="270" cy="38" r="7" fill="#EAB308"/>
-                        </svg>
+                        <iframe
+                            src="https://www.google.com/maps?q=Universiti+Selangor+Bestari+Jaya&output=embed"
+                            width="100%"
+                            height="220"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Google Maps location of UNISEL Bestari Jaya Campus">
+                        </iframe>
                     </div>
                 </div>
 
@@ -141,7 +136,7 @@
                             </div>
                             <div>
                                 <label for="conEmail" class="block text-sm font-semibold mb-1">Email Address <span class="text-red-500">*</span></label>
-                                <input type="email" id="conEmail" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 dark:border-white/20 bg-ivory dark:bg-darkBg text-sm focus:outline-none focus:border-gold">
+                                <input type="email" id="conEmail" required placeholder="you@gmail.com" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 dark:border-white/20 bg-ivory dark:bg-darkBg text-sm focus:outline-none focus:border-gold">
                                 <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
                             </div>
                         </div>
@@ -195,7 +190,7 @@
                             <span class="text-[10px] uppercase tracking-[0.16em] text-gray-300 font-medium mt-0.5">CREATIVE. CRITICAL. INNOVATIVE</span>
                         </div>
                     </div>
-                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-xs">Official cultural and performing arts club of Universiti Selangor (Bestari Jaya &amp; Shah Alam campuses).</p>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-xs">Official cultural and performing arts club of Universiti Selangor (Bestari Jaya campus).</p>
                 </div>
                 <div>
                     <h4 class="text-goldLight text-xs font-bold uppercase tracking-[0.14em] mb-4">Quick Links</h4>
@@ -217,7 +212,7 @@
                     <div class="text-sm text-gray-400 space-y-1.5 leading-relaxed">
                         <p class="text-gray-200 font-medium">Universiti Selangor (Bestari Jaya Campus)</p>
                         <p>Jalan Timur Tambahan, 45600 Bestari Jaya,<br>Selangor Darul Ehsan, Malaysia</p>
-                        <p class="pt-1">Email: <a href="mailto:citraseni.demo@unisel.edu.my" class="text-goldLight hover:underline">citraseni.demo@unisel.edu.my</a></p>
+                        <p class="pt-1">Email: <a href="mailto:citraseniunisel@gmail.com" class="text-goldLight hover:underline">citraseniunisel@gmail.com</a></p>
                     </div>
                 </div>
             </div>
