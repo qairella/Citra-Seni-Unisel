@@ -13,6 +13,7 @@ const GALLERY_DATA = [
 
 const FAQ_DATA = [
     { q: 'Do I need prior experience in dance, theater, or music to join?', a: 'Not at all! Beginners are warmly welcomed. We run guided foundation workshops every semester.' },
+    { q: 'Can UNISEL Shah Alam students join Citra Seni UNISEL?', a: 'Yes! Students from the Shah Alam campus are welcome to join as long as they are willing to commute to the Bestari Jaya (BJ) campus for scheduled rehearsals and activities.' },
     { q: 'Will active members receive official HEP UNISEL e-Merit points?', a: 'Yes! Active members attending rehearsals, workshops, and performances receive verified co-curricular e-Merit points.' },
     { q: 'When and where are weekly rehearsals held?', a: 'Rehearsals are held every Wednesday from 8:30 PM to 10:30 PM at Studio Seni / Dewan Canselor.' },
     { q: 'How does the Membership Fee Calculator work?', a: 'It calculates semester dues, 10%/15% bundle discounts for 2 or 4 semesters, and optional hoodie add-ons in real time.' }
