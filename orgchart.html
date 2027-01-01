@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Organisation Chart | Kelab Citra Seni UNISEL</title>
+    <title>Organisation Chart | Citra Seni UNISEL</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
         }
     </script>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image" href="images/logo.png">
+    <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body class="bg-ivory text-gray-800 dark:bg-darkBg dark:text-gray-100 font-sans antialiased flex flex-col min-h-screen overflow-x-hidden transition-colors duration-300">
 
@@ -28,19 +28,13 @@
     <header class="sticky top-0 z-50 bg-charcoal/95 backdrop-blur-md text-white border-b border-gold/35 shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <a href="index.html" class="flex items-center gap-3 text-left group" aria-label="Kelab Citra Seni UNISEL Home">
-                    <div class="w-11 h-11 rounded-full shrink-0 transition-transform duration-300 group-hover:scale-105">
-                        <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <circle cx="50" cy="50" r="46" fill="#121212" stroke="#EAB308" stroke-width="3.5"/>
-                            <circle cx="50" cy="50" r="39" fill="none" stroke="#D9A10B" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
-                            <path d="M54 18C38 18 26 31 26 48C26 65 39 78 55 78C61 78 67 76 72 72C67 74 62 75 56 74C43 72 34 61 35 47C36 34 45 24 57 20C56 19 55 18 54 18Z" fill="#EAB308"/>
-                            <path d="M58 29L63 39L73 41L65 48L67 58L58 53L49 58L51 48L43 41L53 39L58 29Z" fill="#FAF9F6" opacity="0.92"/>
-                            <circle cx="58" cy="44" r="2.8" fill="#121212"/>
-                        </svg>
+                <a href="index.html" class="flex items-center gap-3 text-left group" aria-label="Citra Seni UNISEL Home">
+                    <div class="w-11 h-11 rounded-full shrink-0 overflow-hidden border-2 border-goldLight transition-transform duration-300 group-hover:scale-105">
+                        <img src="images/logo.png" alt="Logo Citra Seni UNISEL" class="w-full h-full object-cover">
                     </div>
                     <div class="flex flex-col leading-tight">
                         <span class="font-serif font-bold text-lg text-goldLight tracking-wide">Citra Seni</span>
-                        <span class="text-[10px] uppercase tracking-[0.14em] text-gray-300 font-medium hidden sm:block">UNISEL &bull; Creative. Critical. Innovative</span>
+                        <span class="text-[10px] uppercase tracking-[0.14em] text-gray-300 font-medium hidden sm:block">UNISEL &bull; Kreatif. Kritis. Inovatif</span>
                     </div>
                 </a>
 
@@ -87,60 +81,130 @@
         </div>
     </header>
 
-    <!-- MAIN CONTENT: ORG CHART -->
+    <!-- MAIN CONTENT: ORGANISATION CHART -->
     <main class="flex-grow">
         <div class="gold-dot-pattern text-white py-14 text-center border-b border-gold/30">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <span class="inline-block px-3 py-1 rounded-full bg-goldLight/15 border border-goldLight/40 text-goldLight text-[11px] font-semibold uppercase tracking-wider mb-3">CLO2 Bonus Page 3</span>
                 <h1 class="font-serif text-3xl sm:text-5xl font-bold mb-2">Organisation <span class="text-goldLight">Chart</span></h1>
-                <p class="text-gray-300 max-w-2xl mx-auto text-sm sm:text-base">Leadership hierarchy of Kelab Citra Seni UNISEL for the 2026/2027 academic session.</p>
+                <p class="text-gray-300 max-w-2xl mx-auto text-sm sm:text-base">Official leadership hierarchy of Citra Seni UNISEL.</p>
             </div>
         </div>
 
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+            <!-- Tier 1: Club Advisor -->
             <div class="flex justify-center">
                 <div class="soft-card bg-charcoal text-white border-gold/50 rounded-2xl p-6 text-center w-full max-w-sm shadow-xl">
                     <span class="inline-block px-3 py-1 rounded-full bg-gold/20 text-goldLight text-xs font-semibold mb-2">Club Advisor</span>
-                    <h3 class="font-serif text-xl font-bold">Puan Nurul Huda binti Ahmad</h3>
+                    <h3 class="font-serif text-xl font-bold">Puan Shafira Shaqiera binti Drani</h3>
                     <p class="text-xs text-gray-300 mt-1">Student Affairs Division (HEP), UNISEL</p>
                 </div>
             </div>
 
             <div class="hidden sm:flex justify-center -my-6"><div class="w-0.5 h-8 bg-gold/60"></div></div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <!-- Tier 2: President & Vice Presidents -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-6 text-center border-t-4 border-t-gold">
                     <span class="inline-block px-3 py-0.5 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-2">President</span>
-                    <h3 class="font-serif text-lg font-bold dark:text-white">Ahmad Danial bin Rosli</h3>
-                    <p class="text-xs text-gray-500 mt-1">FCVAC &bull; Executive Lead</p>
+                    <h3 class="font-serif text-lg font-bold dark:text-white">Muhammad Nurfitri bin Shahri</h3>
                 </div>
                 <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-6 text-center border-t-4 border-t-gold">
-                    <span class="inline-block px-3 py-0.5 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-2">Vice President</span>
-                    <h3 class="font-serif text-lg font-bold dark:text-white">Nur Aina Safiyya binti Kamal</h3>
-                    <p class="text-xs text-gray-500 mt-1">FESS &bull; Campus Liaison</p>
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-2">Vice President 1</span>
+                    <h3 class="font-serif text-lg font-bold dark:text-white">Putri Durratun Aqielyn binti Ashrul Affendi</h3>
+                </div>
+                <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-6 text-center border-t-4 border-t-gold">
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-2">Vice President 2</span>
+                    <h3 class="font-serif text-lg font-bold dark:text-white">Amin Yusof bin Mohd Azmi</h3>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-2">
+            <!-- Tier 3: Secretariat & Treasury -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center">
                     <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Secretary</span>
-                    <h4 class="font-serif font-bold dark:text-white">Siti Khadijah</h4>
-                    <p class="text-xs text-gray-500 mt-1">Admin &amp; Documentation</p>
+                    <h4 class="font-serif font-bold dark:text-white">Thaavaneswaaran Pillay A/L Rajeswaaran</h4>
+                </div>
+                <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center">
+                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Assistant Secretary</span>
+                    <h4 class="font-serif font-bold dark:text-white">Nehaashre A/P Selvakumaran</h4>
                 </div>
                 <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center">
                     <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Treasurer</span>
-                    <h4 class="font-serif font-bold dark:text-white">Muhammad Harith</h4>
-                    <p class="text-xs text-gray-500 mt-1">Finance &amp; Merch</p>
+                    <h4 class="font-serif font-bold dark:text-white">Sufia Erin binti Mohd Pauzi</h4>
                 </div>
                 <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center">
-                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Creative Tech Lead</span>
-                    <h4 class="font-serif font-bold dark:text-white">Luqman Hakim</h4>
-                    <p class="text-xs text-gray-500 mt-1">Lighting &amp; Projection</p>
+                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Assistant Treasurer</span>
+                    <h4 class="font-serif font-bold dark:text-white">Neeshajeet Kaur A/P Rajindar Singh</h4>
                 </div>
-                <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center">
-                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Performing Arts Lead</span>
-                    <h4 class="font-serif font-bold dark:text-white">Kavitha S.</h4>
-                    <p class="text-xs text-gray-500 mt-1">Dance &amp; Theater</p>
+            </div>
+
+            <!-- Tier 4: Team Managers -->
+            <div>
+                <h2 class="font-serif text-xl font-bold text-center mb-4 dark:text-white">Team Managers</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center border-b-4 border-b-gold">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Team Manager 1</span>
+                        <h4 class="font-serif font-bold dark:text-white">Adelynn Nur Iman binti Nur Azman</h4>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center border-b-4 border-b-gold">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Team Manager 2</span>
+                        <h4 class="font-serif font-bold dark:text-white">Adni Amani binti Pauzi</h4>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5 text-center border-b-4 border-b-gold">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Team Manager 3</span>
+                        <h4 class="font-serif font-bold dark:text-white">Adib Hilmann bin Khairul Izwan</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier 5: 5 Core Division Captains & Seni Media -->
+            <div>
+                <h2 class="font-serif text-xl font-bold text-center mb-4 dark:text-white">Division Captains &amp; Seni Media</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Traditional Dance</span>
+                        <h4 class="font-serif font-bold mb-2 dark:text-white">Sanggar Tari Adikara (STA)</h4>
+                        <ol class="text-xs text-gray-600 dark:text-gray-300 list-decimal list-inside space-y-1">
+                            <li>Elyni Insyirah binti Ja'afar</li>
+                            <li>Aida Mardhiah binti Nor Azli</li>
+                            <li>Noorhazieq Daniel Noorharzuan</li>
+                        </ol>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Modern Dance</span>
+                        <h4 class="font-serif font-bold mb-2 dark:text-white">Krowd Nation</h4>
+                        <ol class="text-xs text-gray-600 dark:text-gray-300 list-decimal list-inside space-y-1">
+                            <li>Anande Jothi A/P Suresh Nathan</li>
+                            <li>Nurul Iqramina Haniem Natasya bt Abdullah</li>
+                        </ol>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Acting &amp; Theatre</span>
+                        <h4 class="font-serif font-bold mb-2 dark:text-white">Layar Panggung Citra (LPC)</h4>
+                        <ol class="text-xs text-gray-600 dark:text-gray-300 list-decimal list-inside space-y-1">
+                            <li>Alyssa Maisara Ishak</li>
+                            <li>Nor Muhammad Aiman bin Hashim</li>
+                        </ol>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Music &amp; Singing</span>
+                        <h4 class="font-serif font-bold mb-2 dark:text-white">Auronix</h4>
+                        <p class="text-xs text-gray-600 dark:text-gray-300">Nur Syazwina Azmira binti Suhazwan</p>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-gold text-[11px] font-semibold mb-2">Zumba</span>
+                        <h4 class="font-serif font-bold mb-2 dark:text-white">Dynamic Groovii</h4>
+                        <ol class="text-xs text-gray-600 dark:text-gray-300 list-decimal list-inside space-y-1">
+                            <li>Muhammad Nur Adha bin Abdullah</li>
+                            <li>Ain Sofia binti Abdul Rashid</li>
+                        </ol>
+                    </div>
+                    <div class="soft-card bg-white dark:bg-darkSurface rounded-2xl p-5">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-charcoal text-goldLight text-[11px] font-semibold mb-2">Seni Media Team</span>
+                        <h4 class="font-serif font-bold mb-1 dark:text-white">Captain Media</h4>
+                        <p class="text-xs text-gray-600 dark:text-gray-300 mb-2">Aliyalindawati binti Bandar</p>
+                        <a href="about.html" class="text-xs text-gold font-semibold hover:underline">View full 9-member list &rarr;</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -163,15 +227,15 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
                 <div>
                     <div class="flex items-center gap-3 mb-4">
-                        <div class="w-11 h-11 rounded-full shrink-0">
-                            <img src="images/logo.png" alt="Logo Kelab Citra Seni UNISEL" class="w-full h-full object-cover">
+                        <div class="w-11 h-11 rounded-full shrink-0 overflow-hidden border-2 border-goldLight">
+                            <img src="images/logo.png" alt="Logo Citra Seni UNISEL" class="w-full h-full object-cover">
                         </div>
                         <div class="flex flex-col leading-tight">
                             <span class="font-serif font-bold text-lg text-goldLight">Citra Seni UNISEL</span>
-                            <span class="text-[10px] uppercase tracking-[0.16em] text-gray-300 font-medium mt-0.5">CREATIVE. CRITICAL. INNOVATIVE</span>
+                            <span class="text-[10px] uppercase tracking-[0.16em] text-gray-300 font-medium mt-0.5">KREATIF. KRITIS. INOVATIF</span>
                         </div>
                     </div>
-                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-xs">Official cultural and performing arts club of Universiti Selangor (Bestari Jaya &amp; Shah Alam campuses).</p>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-xs">Official cultural and performing arts club of Universiti Selangor (Bestari Jaya campus).</p>
                 </div>
                 <div>
                     <h4 class="text-goldLight text-xs font-bold uppercase tracking-[0.14em] mb-4">Quick Links</h4>
@@ -193,7 +257,7 @@
                     <div class="text-sm text-gray-400 space-y-1.5 leading-relaxed">
                         <p class="text-gray-200 font-medium">Universiti Selangor (Bestari Jaya Campus)</p>
                         <p>Jalan Timur Tambahan, 45600 Bestari Jaya,<br>Selangor Darul Ehsan, Malaysia</p>
-                        <p class="pt-1">Email: <a href="mailto:citraseni.demo@unisel.edu.my" class="text-goldLight hover:underline">citraseni.demo@unisel.edu.my</a></p>
+                        <p class="pt-1">Email: <a href="mailto:citraseniunisel@gmail.com" class="text-goldLight hover:underline">citraseniunisel@gmail.com</a></p>
                     </div>
                 </div>
             </div>
